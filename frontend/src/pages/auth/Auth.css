@@ -1,0 +1,190 @@
+.auth-container {
+  max-width: 450px;
+  margin: 60px auto;
+  padding: 40px;
+  background: linear-gradient(135deg, #FFFFFF 0%, #F8F3E7 100%);
+  border-radius: 16px;
+  box-shadow: 0 12px 40px rgba(46, 125, 50, 0.15);
+  text-align: center;
+  animation: fadeInScale 0.8s ease-out;
+  position: relative;
+  overflow: hidden;
+}
+
+.auth-container::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(129, 199, 132, 0.1) 0%, transparent 70%);
+  animation: rotate 20s linear infinite;
+  pointer-events: none;
+}
+
+.auth-container > * {
+  position: relative;
+  z-index: 1;
+}
+
+.auth-container h2 {
+  margin-bottom: 25px;
+  color: #1A1A1A;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+.auth-container input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-top: 12px;
+  border-radius: 8px;
+  border: 2px solid #E0E0E0;
+  font-size: 15px;
+  color: #1A1A1A;
+  background: #FFFFFF;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  animation: fadeIn 0.6s ease-out backwards;
+}
+
+.auth-container input:nth-child(1) { animation-delay: 0.1s; }
+.auth-container input:nth-child(2) { animation-delay: 0.2s; }
+
+.auth-container input:focus {
+  outline: none;
+  border-color: #81C784;
+  transform: scale(1.02);
+  box-shadow: 0 4px 20px rgba(129, 199, 132, 0.3);
+  background: linear-gradient(135deg, #FFFFFF 0%, #F1F8E9 100%);
+}
+
+.auth-container input::placeholder {
+  color: #999;
+}
+
+.auth-container button {
+  margin-top: 20px;
+  padding: 14px;
+  width: 100%;
+  background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+  animation: fadeIn 0.6s ease-out 0.3s backwards;
+  box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+}
+
+.auth-container button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.auth-container button:hover::before {
+  width: 400px;
+  height: 400px;
+}
+
+.auth-container button:hover {
+  background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 100%);
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 25px rgba(46, 125, 50, 0.4);
+}
+
+.auth-container button:active {
+  transform: translateY(-1px) scale(1);
+}
+
+.auth-container button:disabled {
+  background: #81C784;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.auth-container p {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #666;
+}
+
+.auth-container p span {
+  color: #2E7D32;
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.auth-container p span:hover {
+  color: #81C784;
+}
+
+.back-btn {
+  background: #666;
+  color: #FFFFFF;
+  border: none;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+  background: #555;
+  transform: translateY(-2px);
+}
+
+.link {
+  color: #2E7D32;
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: #81C784;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - MEDIA QUERIES
+   ============================================ */
+
+/* Tablets y móviles (768px y menos) */
+@media (max-width: 768px) {
+  .auth-container {
+    margin: 30px 20px;
+    padding: 30px 25px;
+  }
+
+  .auth-container h2 {
+    font-size: 1.6em;
+  }
+}
+
+/* Móviles (480px y menos) */
+@media (max-width: 480px) {
+  .auth-container {
+    margin: 20px 15px;
+    padding: 25px 20px;
+  }
+
+  .auth-container h2 {
+    font-size: 1.4em;
+  }
+}

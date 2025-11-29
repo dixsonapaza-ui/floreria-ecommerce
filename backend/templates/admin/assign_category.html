@@ -1,0 +1,44 @@
+{% extends "admin/base_site.html" %}
+{% load i18n l10n %}
+
+{% block content %}
+<h1>{{ title }}</h1>
+
+<p>Selecciona la categoría que deseas asignar a los siguientes productos:</p>
+
+<ul>
+    {% for product in products %}
+    <li><strong>{{ product.name }}</strong>{% if product.category %} (Categoría actual: {{ product.category.name }}){% endif %}</li>
+    {% endfor %}
+</ul>
+
+<form method="post" action="">
+    {% csrf_token %}
+    
+    {% for obj in products %}
+    <input type="hidden" name="{{ action_checkbox_name }}" value="{{ obj.pk|unlocalize }}" />
+    {% endfor %}
+    
+    <input type="hidden" name="action" value="assign_category_to_products" />
+    <input type="hidden" name="apply" value="1" />
+    
+    <div style="margin: 20px 0;">
+        <label for="category" style="display: block; margin-bottom: 10px; font-weight: 600;">
+            Categoría:
+        </label>
+        <select name="category" id="category" style="width: 100%; max-width: 400px; padding: 10px; font-size: 14px; border: 2px solid #E0E0E0; border-radius: 8px;">
+            <option value="">-- Selecciona una categoría --</option>
+            {% for category in categories %}
+            <option value="{{ category.id }}">{{ category.name }}</option>
+            {% endfor %}
+        </select>
+    </div>
+    
+    <div style="margin-top: 30px;">
+        <input type="submit" value="Aplicar" style="padding: 12px 24px; background: #2E7D32; color: #FFFFFF; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 14px;" />
+        <a href="." style="margin-left: 15px; padding: 12px 24px; background: #666; color: #FFFFFF; text-decoration: none; border-radius: 8px; display: inline-block; font-weight: 600; font-size: 14px;">Cancelar</a>
+    </div>
+</form>
+
+{% endblock %}
+

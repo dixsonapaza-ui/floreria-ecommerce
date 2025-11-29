@@ -1,0 +1,16 @@
+.app-layout {
+  width: 100%;
+  min-height: 100vh;
+  background: transparent;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  position: relative;
+  z-index: 1;
+}
+
+.app-layout > * {
+  width: 100%;
+  max-width: 1200px;
+}

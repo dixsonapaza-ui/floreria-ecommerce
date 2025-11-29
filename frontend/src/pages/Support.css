@@ -1,0 +1,311 @@
+.support-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  animation: fadeIn 0.8s ease-out;
+  position: relative;
+}
+
+.back-to-home-btn {
+  background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+  color: #FFFFFF;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 30px;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.back-to-home-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(46, 125, 50, 0.4);
+  background: linear-gradient(135deg, #1B5E20 0%, #2E7D32 100%);
+}
+
+.back-to-home-btn:active {
+  transform: translateY(0);
+}
+
+.support-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.support-header h1 {
+  color: #FFFFFF;
+  font-size: 2.5em;
+  margin-bottom: 15px;
+  font-weight: 700;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.support-header p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.2em;
+}
+
+/* Sección de Contacto */
+.contact-section {
+  margin-bottom: 60px;
+}
+
+.contact-section h2 {
+  color: #FFFFFF;
+  font-size: 2em;
+  margin-bottom: 30px;
+  text-align: center;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.contact-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.contact-card {
+  background: linear-gradient(
+    135deg,
+    rgba(30, 60, 30, 0.95) 0%,
+    rgba(20, 50, 20, 0.9) 50%,
+    rgba(30, 60, 30, 0.95) 100%
+  );
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(129, 199, 132, 0.2);
+  border-radius: 16px;
+  padding: 30px;
+  text-align: center;
+  box-shadow: 
+    0 4px 20px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+}
+
+.contact-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(46, 125, 50, 0.2);
+  border-color: #81C784;
+}
+
+.whatsapp-card:hover {
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: white;
+}
+
+.whatsapp-card:hover .whatsapp-icon {
+  color: white;
+}
+
+.email-card:hover {
+  background: linear-gradient(135deg, #2E7D32 0%, #1B5E20 100%);
+  color: white;
+}
+
+.email-card:hover .email-icon {
+  color: white;
+}
+
+.hours-card {
+  cursor: default;
+}
+
+.hours-card:hover {
+  background: linear-gradient(135deg, #81C784 0%, #66BB6A 100%);
+  color: white;
+}
+
+.hours-card:hover .hours-icon {
+  color: white;
+}
+
+.contact-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(46, 125, 50, 0.1);
+  transition: all 0.3s ease;
+}
+
+.whatsapp-icon {
+  color: #25D366;
+}
+
+.email-icon {
+  color: #2E7D32;
+}
+
+.hours-icon {
+  color: #81C784;
+}
+
+.contact-card h3 {
+  color: #FFFFFF;
+  font-size: 1.4em;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+}
+
+.contact-card:hover h3 {
+  color: white;
+}
+
+.contact-card p {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 15px;
+  font-size: 0.95em;
+}
+
+.contact-card:hover p {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.contact-action {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 600;
+  font-size: 0.9em;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.contact-card:hover .contact-action {
+  color: white;
+}
+
+/* Sección de FAQ */
+.faq-section {
+  margin-top: 60px;
+}
+
+.faq-section h2 {
+  color: #FFFFFF;
+  font-size: 2em;
+  margin-bottom: 30px;
+  text-align: center;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.faq-item {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(5px);
+  border-radius: 12px;
+  border: 1px solid rgba(129, 199, 132, 0.2);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.faq-item:hover {
+  border-color: rgba(129, 199, 132, 0.5);
+  box-shadow: 0 4px 15px rgba(46, 125, 50, 0.3);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.faq-item.open {
+  border-color: rgba(129, 199, 132, 0.6);
+  box-shadow: 0 6px 20px rgba(46, 125, 50, 0.4);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.faq-question {
+  padding: 20px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.faq-question:hover {
+  background: rgba(129, 199, 132, 0.1);
+}
+
+.faq-question h3 {
+  color: #FFFFFF;
+  font-size: 1.1em;
+  font-weight: 600;
+  margin: 0;
+  flex: 1;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+}
+
+.faq-icon {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #2E7D32;
+  color: white;
+  border-radius: 50%;
+  font-size: 1.5em;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+  margin-left: 15px;
+}
+
+.faq-item.open .faq-icon {
+  background: #81C784;
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 25px 20px 25px;
+  animation: slideDown 0.3s ease-out;
+}
+
+.faq-answer p {
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  margin: 0;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .support-container {
+    padding: 20px 15px;
+  }
+
+  .support-header h1 {
+    font-size: 2em;
+  }
+
+  .contact-options {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-question h3 {
+    font-size: 1em;
+  }
+}
+

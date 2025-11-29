@@ -1,0 +1,96 @@
+.floating-leaves-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 200vh; /* Altura extendida para cubrir scroll */
+  min-height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+  overflow: visible; /* Permitir que se vean fuera del contenedor */
+}
+
+.floating-leaf {
+  position: absolute;
+  opacity: 0.15;
+  filter: blur(1.5px);
+  animation: floatLeaf infinite ease-in-out;
+  will-change: transform;
+  user-select: none;
+}
+
+/* Animación de flotación con rotación más dinámica */
+@keyframes floatLeaf {
+  0%, 100% {
+    transform: translateY(0) translateX(0) rotate(0deg) scale(1);
+  }
+  25% {
+    transform: translateY(-40px) translateX(15px) rotate(8deg) scale(1.05);
+  }
+  50% {
+    transform: translateY(-80px) translateX(-15px) rotate(-8deg) scale(0.95);
+  }
+  75% {
+    transform: translateY(-40px) translateX(8px) rotate(5deg) scale(1.02);
+  }
+}
+
+/* Efecto de brillo sutil en algunas hojas */
+.floating-leaf:nth-child(3n) {
+  filter: blur(1px);
+  opacity: 0.2;
+}
+
+.floating-leaf:nth-child(5n) {
+  filter: blur(2.5px);
+  opacity: 0.12;
+}
+
+.floating-leaf:nth-child(7n) {
+  filter: blur(0.5px);
+  opacity: 0.18;
+}
+
+/* Variación de animaciones para más dinamismo */
+.floating-leaf:nth-child(2n) {
+  animation-timing-function: ease-in-out;
+}
+
+.floating-leaf:nth-child(3n) {
+  animation-timing-function: cubic-bezier(0.4, 0, 0.6, 1);
+}
+
+.floating-leaf:nth-child(4n) {
+  animation-timing-function: ease-out;
+}
+
+/* Efecto de profundidad con diferentes opacidades y tamaños */
+.floating-leaf:nth-child(odd) {
+  opacity: 0.13;
+  z-index: 1;
+}
+
+.floating-leaf:nth-child(even) {
+  opacity: 0.17;
+  z-index: 2;
+}
+
+/* Hojas más grandes con menos opacidad para efecto de profundidad */
+.floating-leaf:nth-child(6n) {
+  opacity: 0.1;
+  filter: blur(3px);
+}
+
+/* Hojas más pequeñas con más opacidad */
+.floating-leaf:nth-child(8n) {
+  opacity: 0.2;
+  filter: blur(0.8px);
+}
+
+/* Efecto de brillo en hover (aunque no se puede hacer hover, 
+   esto crea variación visual) */
+.floating-leaf:nth-child(10n) {
+  filter: blur(1.2px) brightness(1.1);
+  opacity: 0.16;
+}
+

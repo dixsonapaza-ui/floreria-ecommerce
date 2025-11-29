@@ -1,0 +1,232 @@
+:root {
+  /* Paleta de colores de florería */
+  --verde-oscuro: #2E7D32;
+  --verde-suave: #81C784;
+  --blanco: #FFFFFF;
+  --negro-suave: #1A1A1A;
+  --beige-floral: #F8F3E7;
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color: #FFFFFF;
+  background-color: #0a1a0a;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Fondo global igual al de Login/Registro */
+html {
+  background: linear-gradient(135deg, #0a1a0a 0%, #1a3a1a 50%, #0a1a0a 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+body {
+  background: linear-gradient(135deg, #0a1a0a 0%, #1a3a1a 50%, #0a1a0a 100%);
+  background-attachment: fixed;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Las hojas ahora se manejan con el componente FloatingLeaves */
+/* Se mantienen estos estilos para compatibilidad si es necesario */
+#root {
+  position: relative;
+  min-height: 100vh;
+}
+
+/* ============================================
+   ANIMACIONES GLOBALES Y EFECTOS
+   ============================================ */
+
+/* Animación de entrada suave para toda la página */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Animación de brillo para elementos destacados */
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+/* Animación de pulso para elementos interactivos */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+}
+
+/* Animación de flotación para elementos decorativos */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Animación de rotación suave */
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Animación de escala al aparecer */
+@keyframes scaleIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Efecto de partículas de fondo */
+@keyframes particle {
+  0% {
+    transform: translateY(100vh) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-100vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Animación de brillo deslizante */
+@keyframes slideShine {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* Aplicar animación de entrada a elementos principales */
+body {
+  animation: fadeIn 0.6s ease-out;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  font-weight: 500;
+  color: var(--verde-oscuro);
+  text-decoration: inherit;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--verde-suave);
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  min-height: 100vh;
+  display: block;
+  background-color: var(--beige-floral);
+  color: var(--negro-suave);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--negro-suave);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.2;
+}
+
+p {
+  color: var(--negro-suave);
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--verde-oscuro);
+  color: var(--blanco);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--verde-suave);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(46, 125, 50, 0.3);
+}
+
+button:focus,
+button:focus-visible {
+  outline: 2px solid var(--verde-oscuro);
+  outline-offset: 2px;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN - MEDIA QUERIES GLOBALES
+   ============================================ */
+
+/* Tablets (768px y menos) */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2.5em;
+  }
+}
+
+/* Móviles (480px y menos) */
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2em;
+  }
+
+  body {
+    font-size: 14px;
+  }
+}
