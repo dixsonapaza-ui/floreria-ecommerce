@@ -1,0 +1,2458 @@
+[
+{
+  "model": "products.category",
+  "pk": 1,
+  "fields": {
+    "name": "Arreglos"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 3,
+  "fields": {
+    "name": "Rosas"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 4,
+  "fields": {
+    "name": "Plantas de Interior"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 5,
+  "fields": {
+    "name": "Suculentas"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 6,
+  "fields": {
+    "name": "Plantas de Exterior"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 7,
+  "fields": {
+    "name": "Arreglos Florales"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 8,
+  "fields": {
+    "name": "Plantas Aromáticas"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 9,
+  "fields": {
+    "name": "Orquídeas"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 10,
+  "fields": {
+    "name": "Cactus"
+  }
+},
+{
+  "model": "products.category",
+  "pk": 11,
+  "fields": {
+    "name": "PvZ"
+  }
+},
+{
+  "model": "products.product",
+  "pk": 1,
+  "fields": {
+    "name": "Guisantralladora",
+    "description": "Ataque: 10/10. La máquina de matar zombis más eficiente del juego.\r\nDefensa: 7/10. Destruye antes de que lleguen, pero es vulnerable a los ataques directos.\r\nPrecio: 4/10. Extremadamente cara, pero vale cada moneda.\r\nDiseño: 10/10. El guisante con casco y ametralladora es icónico.\r\nEfectividad: Imparable en combinación con la Plantorcha.",
+    "price": "12.00",
+    "stock": 9,
+    "category": 11,
+    "image": "products/GuisantralladoraPvz1_5viqN2w.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 4,
+  "fields": {
+    "name": "Rosa Roja Clásica",
+    "description": "Hermosas rosas rojas frescas, perfectas para expresar amor y pasión. Ideal para regalos románticos.",
+    "price": "45.00",
+    "stock": 50,
+    "category": 3,
+    "image": "products/ROSA_ROJA_CLASICA.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 5,
+  "fields": {
+    "name": "Rosa Blanca Elegante",
+    "description": "Rosas blancas puras y elegantes, símbolo de pureza e inocencia. Perfectas para ocasiones especiales.",
+    "price": "42.00",
+    "stock": 40,
+    "category": 3,
+    "image": "products/Rosa_Blanca_elegante.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 6,
+  "fields": {
+    "name": "Rosa Rosa Romántica",
+    "description": "Delicadas rosas rosadas que transmiten ternura y gratitud. Ideal para mostrar aprecio.",
+    "price": "40.00",
+    "stock": 35,
+    "category": 3,
+    "image": "products/Rosa_rosa.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 7,
+  "fields": {
+    "name": "Rosa Amarilla Brillante",
+    "description": "Rosas amarillas vibrantes que expresan amistad y alegría. Perfectas para celebrar.",
+    "price": "38.00",
+    "stock": 30,
+    "category": 3,
+    "image": "products/Rosa_amarilla.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 8,
+  "fields": {
+    "name": "Monstera Deliciosa",
+    "description": "Planta tropical de hojas grandes y perforadas. Perfecta para decorar interiores modernos. Fácil cuidado.",
+    "price": "85.00",
+    "stock": 25,
+    "category": 4,
+    "image": "products/Monstera.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 9,
+  "fields": {
+    "name": "Pothos Dorado",
+    "description": "Planta colgante de fácil mantenimiento. Purifica el aire y crece rápidamente. Ideal para principiantes.",
+    "price": "35.00",
+    "stock": 60,
+    "category": 4,
+    "image": "products/photos.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 10,
+  "fields": {
+    "name": "Sansevieria Trifasciata",
+    "description": "También conocida como Lengua de Suegra. Planta muy resistente que purifica el aire. Perfecta para oficinas.",
+    "price": "45.00",
+    "stock": 40,
+    "category": 4,
+    "image": "products/sansi.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 11,
+  "fields": {
+    "name": "Ficus Lyrata",
+    "description": "Planta de hojas grandes en forma de violín. Elegante y decorativa. Requiere luz indirecta.",
+    "price": "120.00",
+    "stock": 15,
+    "category": 4,
+    "image": "products/fyctus.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 12,
+  "fields": {
+    "name": "Calathea Medallion",
+    "description": "Planta con hojas decorativas en tonos verdes y púrpuras. Ideal para ambientes húmedos.",
+    "price": "55.00",
+    "stock": 20,
+    "category": 4,
+    "image": "products/medallion.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 13,
+  "fields": {
+    "name": "Echeveria Elegans",
+    "description": "Suculenta en forma de rosa con hojas carnosas. Muy resistente y fácil de cuidar. Perfecta para principiantes.",
+    "price": "25.00",
+    "stock": 80,
+    "category": 5,
+    "image": "products/Elegans.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 14,
+  "fields": {
+    "name": "Aloe Vera",
+    "description": "Planta medicinal con propiedades curativas. Ideal para quemaduras y cuidado de la piel. Muy fácil de mantener.",
+    "price": "30.00",
+    "stock": 70,
+    "category": 5,
+    "image": "products/aloe__vera.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 15,
+  "fields": {
+    "name": "Crassula Ovata",
+    "description": "También conocida como Árbol de Jade. Suculenta que atrae la buena suerte según el Feng Shui.",
+    "price": "35.00",
+    "stock": 50,
+    "category": 5,
+    "image": "products/clasula.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 16,
+  "fields": {
+    "name": "Haworthia Fasciata",
+    "description": "Pequeña suculenta con rayas blancas. Perfecta para terrarios y espacios pequeños.",
+    "price": "20.00",
+    "stock": 90,
+    "category": 5,
+    "image": "products/hawor.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 17,
+  "fields": {
+    "name": "Lavanda",
+    "description": "Planta aromática con flores moradas. Perfecta para jardines y terrazas. Atrae mariposas.",
+    "price": "40.00",
+    "stock": 44,
+    "category": 6,
+    "image": "products/lavanda.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 18,
+  "fields": {
+    "name": "Hortensia Azul",
+    "description": "Arbusto con grandes flores azules. Ideal para jardines con sombra parcial. Muy decorativa.",
+    "price": "75.00",
+    "stock": 17,
+    "category": 6,
+    "image": "products/Hortensia_Azul.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 19,
+  "fields": {
+    "name": "Geranio Rojo",
+    "description": "Planta de exterior muy resistente con flores rojas vibrantes. Fácil cuidado y floración continua.",
+    "price": "28.00",
+    "stock": 55,
+    "category": 6,
+    "image": "products/Geraneo_rojo.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 20,
+  "fields": {
+    "name": "Petunia Multicolor",
+    "description": "Planta colgante con flores en diversos colores. Perfecta para balcones y jardineras.",
+    "price": "32.00",
+    "stock": 40,
+    "category": 6,
+    "image": "products/multicolor.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 21,
+  "fields": {
+    "name": "Arreglo de Rosas Rojas",
+    "description": "Hermoso arreglo floral con 12 rosas rojas, follaje verde y decoración elegante. Perfecto para aniversarios.",
+    "price": "180.00",
+    "stock": 15,
+    "category": 7,
+    "image": "products/arreglo_rosas.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 22,
+  "fields": {
+    "name": "Ramo de Girasoles",
+    "description": "Arreglo alegre con girasoles frescos y follaje complementario. Transmite alegría y energía positiva.",
+    "price": "95.00",
+    "stock": 20,
+    "category": 7,
+    "image": "products/girasoles.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 23,
+  "fields": {
+    "name": "Centro de Mesa Elegante",
+    "description": "Arreglo floral para centro de mesa con flores variadas y colores armoniosos. Ideal para eventos.",
+    "price": "150.00",
+    "stock": 12,
+    "category": 7,
+    "image": "products/mesa.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 24,
+  "fields": {
+    "name": "Cesta de Flores Mixtas",
+    "description": "Hermosa cesta con flores de temporada en colores vibrantes. Perfecta para cualquier ocasión.",
+    "price": "120.00",
+    "stock": 18,
+    "category": 7,
+    "image": "products/mixtas_UXcKnxP.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 25,
+  "fields": {
+    "name": "Albahaca",
+    "description": "Hierba aromática perfecta para cocina. Hojas frescas y fragantes. Fácil de cultivar en maceta.",
+    "price": "18.00",
+    "stock": 100,
+    "category": 8,
+    "image": "products/albahca.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 26,
+  "fields": {
+    "name": "Romero",
+    "description": "Planta aromática perenne. Ideal para cocina y jardín. Muy resistente y fácil de mantener.",
+    "price": "22.00",
+    "stock": 80,
+    "category": 8,
+    "image": "products/romero.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 27,
+  "fields": {
+    "name": "Menta",
+    "description": "Hierba aromática refrescante. Perfecta para tés y cócteles. Crece rápidamente.",
+    "price": "20.00",
+    "stock": 90,
+    "category": 8,
+    "image": "products/Menta.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 28,
+  "fields": {
+    "name": "Tomillo",
+    "description": "Planta aromática pequeña y resistente. Ideal para jardines de hierbas y cocina mediterránea.",
+    "price": "19.00",
+    "stock": 85,
+    "category": 8,
+    "image": "products/Tomillo.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 29,
+  "fields": {
+    "name": "Orquídea Phalaenopsis Blanca",
+    "description": "Elegante orquídea blanca de larga duración. Floración de varios meses. Perfecta para interiores.",
+    "price": "95.00",
+    "stock": 25,
+    "category": 9,
+    "image": "products/blanca.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 30,
+  "fields": {
+    "name": "Orquídea Morada",
+    "description": "Hermosa orquídea en tonos morados. Exótica y elegante. Requiere cuidados específicos.",
+    "price": "110.00",
+    "stock": 18,
+    "category": 9,
+    "image": "products/Morada.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 31,
+  "fields": {
+    "name": "Orquídea Rosa",
+    "description": "Delicada orquídea en tonos rosados. Floración espectacular y duradera.",
+    "price": "100.00",
+    "stock": 20,
+    "category": 9,
+    "image": "products/Orquidea_rosa_.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.product",
+  "pk": 35,
+  "fields": {
+    "name": "Planta Carnivora",
+    "description": "Planta que come pe",
+    "price": "100.00",
+    "stock": 0,
+    "category": 11,
+    "image": "products/carnivora.png",
+    "image_url": null
+  }
+},
+{
+  "model": "products.cart",
+  "pk": 1,
+  "fields": {
+    "user": 3,
+    "created_at": "2025-11-29T02:08:44.798Z",
+    "updated_at": "2025-11-29T02:08:44.798Z"
+  }
+},
+{
+  "model": "products.cart",
+  "pk": 2,
+  "fields": {
+    "user": 5,
+    "created_at": "2025-11-29T10:03:35.577Z",
+    "updated_at": "2025-11-29T10:03:35.577Z"
+  }
+},
+{
+  "model": "products.cartitem",
+  "pk": 34,
+  "fields": {
+    "cart": 1,
+    "product": 21,
+    "quantity": 1
+  }
+},
+{
+  "model": "products.cartitem",
+  "pk": 35,
+  "fields": {
+    "cart": 1,
+    "product": 24,
+    "quantity": 1
+  }
+},
+{
+  "model": "products.order",
+  "pk": 1,
+  "fields": {
+    "user": 3,
+    "order_number": "ORD-PPS5OPCR0P",
+    "subtotal": "75.00",
+    "discount": "0.00",
+    "total": "75.00",
+    "shipping_address": 1,
+    "coupon": null,
+    "payment_method": "card",
+    "created_at": "2025-11-29T03:15:06.137Z",
+    "updated_at": "2025-11-29T18:51:01.260Z",
+    "status": "completed"
+  }
+},
+{
+  "model": "products.order",
+  "pk": 3,
+  "fields": {
+    "user": 3,
+    "order_number": "ORD-LV8T5RKPR8",
+    "subtotal": "150.00",
+    "discount": "15.00",
+    "total": "135.00",
+    "shipping_address": 1,
+    "coupon": 1,
+    "payment_method": "card",
+    "created_at": "2025-11-29T06:13:27.432Z",
+    "updated_at": "2025-11-29T06:14:31.548Z",
+    "status": "pending"
+  }
+},
+{
+  "model": "products.order",
+  "pk": 4,
+  "fields": {
+    "user": 3,
+    "order_number": "ORD-5WJKSRDIXS",
+    "subtotal": "108.00",
+    "discount": "10.80",
+    "total": "97.20",
+    "shipping_address": 1,
+    "coupon": 1,
+    "payment_method": "card",
+    "created_at": "2025-11-29T08:03:30.906Z",
+    "updated_at": "2025-11-29T08:03:30.906Z",
+    "status": "pending"
+  }
+},
+{
+  "model": "products.orderitem",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "product": 18,
+    "quantity": 1,
+    "price": "75.00"
+  }
+},
+{
+  "model": "products.orderitem",
+  "pk": 3,
+  "fields": {
+    "order": 3,
+    "product": 18,
+    "quantity": 2,
+    "price": "75.00"
+  }
+},
+{
+  "model": "products.orderitem",
+  "pk": 4,
+  "fields": {
+    "order": 4,
+    "product": 1,
+    "quantity": 9,
+    "price": "12.00"
+  }
+},
+{
+  "model": "products.address",
+  "pk": 1,
+  "fields": {
+    "user": 3,
+    "full_name": "Pepit",
+    "phone": "992116100",
+    "address_line1": "Calle 8 de enero",
+    "address_line2": "",
+    "city": "Arequipa",
+    "state": "Arequipa",
+    "postal_code": "21100",
+    "country": "Perú",
+    "is_default": true,
+    "created_at": "2025-11-29T02:43:14.007Z"
+  }
+},
+{
+  "model": "products.coupon",
+  "pk": 1,
+  "fields": {
+    "code": "peru",
+    "discount_type": "percentage",
+    "discount_value": "10.00",
+    "min_purchase": "10.00",
+    "max_discount": null,
+    "valid_from": "2025-11-28T03:07:10Z",
+    "valid_to": "2025-11-30T03:07:14Z",
+    "is_active": true,
+    "usage_limit": 10,
+    "used_count": 3
+  }
+},
+{
+  "model": "products.coupon",
+  "pk": 2,
+  "fields": {
+    "code": "tecsup",
+    "discount_type": "fixed",
+    "discount_value": "100.00",
+    "min_purchase": "30.00",
+    "max_discount": "500.00",
+    "valid_from": "2025-11-29T05:30:51Z",
+    "valid_to": "2026-11-28T05:30:57Z",
+    "is_active": true,
+    "usage_limit": 10,
+    "used_count": 0
+  }
+},
+{
+  "model": "products.review",
+  "pk": 1,
+  "fields": {
+    "product": 1,
+    "user": 3,
+    "rating": 5,
+    "comment": "Ataque: Dispara ráfagas de cuatro guisantes a alta velocidad.\r\nDaño: Cada guisante hace el daño estándar, por lo que su alta cadencia de disparo inflige un daño masivo a los zombis.\r\nEfectividad: Es una de las plantas más potentes del juego para causar daño constante y rápido.\r\nSinergia: Es especialmente eficaz cuando se usa junto con una Nuez para protegerla y un Guisantorcha para duplicar el daño de sus proyectiles. \r\nConsideraciones\r\nVulnerabilidad: Es vulnerable a los zombis que saltan (como el Zombi Saltador) o que destruyen plantas rápidamente (como el Zombi Minero).\r\nPotencia bruta: A pesar de su elevado coste y recarga lenta, la Guisantralladora es una opción de daño formidable para oleadas de zombis fuertes y jefes.",
+    "created_at": "2025-11-29T03:34:20.202Z",
+    "updated_at": "2025-11-29T04:31:03.782Z"
+  }
+},
+{
+  "model": "products.review",
+  "pk": 2,
+  "fields": {
+    "product": 8,
+    "user": 3,
+    "rating": 5,
+    "comment": "",
+    "created_at": "2025-11-29T03:47:18.836Z",
+    "updated_at": "2025-11-29T03:47:18.836Z"
+  }
+},
+{
+  "model": "products.review",
+  "pk": 3,
+  "fields": {
+    "product": 6,
+    "user": 3,
+    "rating": 5,
+    "comment": "Bueno bonito y caro",
+    "created_at": "2025-11-29T04:30:30.681Z",
+    "updated_at": "2025-11-29T04:30:30.681Z"
+  }
+},
+{
+  "model": "products.review",
+  "pk": 4,
+  "fields": {
+    "product": 18,
+    "user": 3,
+    "rating": 5,
+    "comment": "Muy Azul XDE",
+    "created_at": "2025-11-29T06:03:41.071Z",
+    "updated_at": "2025-11-29T06:03:41.071Z"
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$cS3pYZyh4u5Z3qAu2runiW$61F+z9EgPOJ8eizWVmmB6yGvGNoChELAdhoV3S+2GKI=",
+    "last_login": "2025-11-28T20:49:46.619Z",
+    "is_superuser": true,
+    "username": "alex",
+    "first_name": "",
+    "last_name": "",
+    "email": "alex@hotmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-11-28T20:49:24.776Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$BCalBQW6C47IypPINn7kwI$QblB4d3Q2bdInaBwnGpKsnZU9SGwyfMY0o+At4XOkg8=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "alexanderr",
+    "first_name": "",
+    "last_name": "",
+    "email": "1@hotmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-11-28T22:34:59.108Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$xBLpMWKFwCa1b4DkSVCrUJ$vrCMvnGM0ZrAYxaf5pJXsJLOExXTUfuO4UgAdrJb840=",
+    "last_login": "2025-11-29T18:45:11.842Z",
+    "is_superuser": true,
+    "username": "yonaydixson",
+    "first_name": "Yonay",
+    "last_name": "Dixson",
+    "email": "dixson.apaza@tecsup.edu.pe",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-11-29T00:39:03.493Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 4,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$rcU1u0lWBK1uZAeT2dsphe$9F0/AlIlkQhWENuXBQx3tHGdaoz9cHyV//BIQO8yNok=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "nuevousuario",
+    "first_name": "",
+    "last_name": "",
+    "email": "usuario@email.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-11-29T07:08:32.287Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "pk": 5,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$vUCGM1J8bXcpkkke8K1rm7$/CvkEN0NBk1glSvmydnpUIppgpZANr3OBO0iWvPIAss=",
+    "last_login": "2025-11-29T18:44:34.204Z",
+    "is_superuser": false,
+    "username": "pepito",
+    "first_name": "",
+    "last_name": "",
+    "email": "pepito@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-11-29T10:03:24.189Z",
+    "groups": [
+      1
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2025-11-28T20:50:32.715Z",
+    "user": 1,
+    "content_type": 4,
+    "object_id": "1",
+    "object_repr": "Arreglos",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2025-11-28T20:50:47.642Z",
+    "user": 1,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "planta",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2025-11-28T20:58:29.812Z",
+    "user": 1,
+    "content_type": 4,
+    "object_id": "2",
+    "object_repr": "asd",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2025-11-28T20:58:46.451Z",
+    "user": 1,
+    "content_type": 1,
+    "object_id": "2",
+    "object_repr": "asd",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2025-11-28T21:36:02.336Z",
+    "user": 1,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "planta",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Stock\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2025-11-28T21:52:25.594Z",
+    "user": 1,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "planta",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2025-11-28T21:52:43.510Z",
+    "user": 1,
+    "content_type": 1,
+    "object_id": "3",
+    "object_repr": "ASD",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2025-11-29T03:03:53.284Z",
+    "user": 3,
+    "content_type": 3,
+    "object_id": "6",
+    "object_repr": "16 x Ficus Lyrata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Quantity\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2025-11-29T03:04:38.177Z",
+    "user": 3,
+    "content_type": 3,
+    "object_id": "6",
+    "object_repr": "17 x Ficus Lyrata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Quantity\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2025-11-29T03:07:37.824Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "tecsup - 10%",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2025-11-29T03:08:32.480Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "tecsup - 10.00%",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Min purchase\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2025-11-29T03:09:02.904Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "tecsup - 10.00%",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Valid from\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2025-11-29T03:12:18.617Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "peru - 10.00%",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Code\", \"Discount type\", \"Max discount\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2025-11-29T03:14:15.941Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "peru - 10.00%",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Min purchase\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2025-11-29T03:16:17.860Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "1",
+    "object_repr": "Order ORD-PPS5OPCR0P - yonaydixson - S/ 75.00",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2025-11-29T04:12:38.428Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "peru - 10.00%",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Min purchase\", \"Max discount\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2025-11-29T04:13:12.990Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "peru - 10%",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Discount type\", \"Max discount\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2025-11-29T04:14:12.160Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "peru - 10.00%",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Max discount\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2025-11-29T04:31:03.786Z",
+    "user": 3,
+    "content_type": 15,
+    "object_id": "1",
+    "object_repr": "yonaydixson - planta - 5⭐",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Comment\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2025-11-29T04:44:44.774Z",
+    "user": 3,
+    "content_type": 4,
+    "object_id": "11",
+    "object_repr": "PvZ",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2025-11-29T04:44:50.417Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\", \"Description\", \"Category\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2025-11-29T04:44:59.143Z",
+    "user": 3,
+    "content_type": 4,
+    "object_id": "2",
+    "object_repr": "asd",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2025-11-29T04:46:08.371Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2025-11-29T04:52:03.490Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2025-11-29T04:57:49.959Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2025-11-29T04:58:01.743Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2025-11-29T05:05:55.486Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 28,
+  "fields": {
+    "action_time": "2025-11-29T05:06:18.209Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 29,
+  "fields": {
+    "action_time": "2025-11-29T05:06:29.060Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 30,
+  "fields": {
+    "action_time": "2025-11-29T05:09:07.160Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 31,
+  "fields": {
+    "action_time": "2025-11-29T05:09:15.447Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 32,
+  "fields": {
+    "action_time": "2025-11-29T05:12:36.368Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 33,
+  "fields": {
+    "action_time": "2025-11-29T05:12:42.649Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 34,
+  "fields": {
+    "action_time": "2025-11-29T05:13:22.134Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 35,
+  "fields": {
+    "action_time": "2025-11-29T05:13:29.654Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "1",
+    "object_repr": "Guisantralladora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 36,
+  "fields": {
+    "action_time": "2025-11-29T05:15:16.235Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "34",
+    "object_repr": "Cactus Estrella",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 37,
+  "fields": {
+    "action_time": "2025-11-29T05:16:02.782Z",
+    "user": 3,
+    "content_type": 4,
+    "object_id": "2",
+    "object_repr": "asd",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 38,
+  "fields": {
+    "action_time": "2025-11-29T05:16:14.287Z",
+    "user": 3,
+    "content_type": 4,
+    "object_id": "11",
+    "object_repr": "PvZ",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 39,
+  "fields": {
+    "action_time": "2025-11-29T05:17:05.853Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "34",
+    "object_repr": "Cactus Estrella",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 40,
+  "fields": {
+    "action_time": "2025-11-29T05:20:58.353Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "2",
+    "object_repr": "asd",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 41,
+  "fields": {
+    "action_time": "2025-11-29T05:23:12.528Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "35",
+    "object_repr": "Plana Carnivora",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 42,
+  "fields": {
+    "action_time": "2025-11-29T05:28:47.619Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "35",
+    "object_repr": "Planta Carnivora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 43,
+  "fields": {
+    "action_time": "2025-11-29T05:28:55.297Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "35",
+    "object_repr": "Planta Carnivora",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 44,
+  "fields": {
+    "action_time": "2025-11-29T05:31:10.032Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "2",
+    "object_repr": "tecsup - 100%",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 45,
+  "fields": {
+    "action_time": "2025-11-29T05:40:50.547Z",
+    "user": 3,
+    "content_type": 4,
+    "object_id": "11",
+    "object_repr": "PvZ",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 46,
+  "fields": {
+    "action_time": "2025-11-29T05:49:55.944Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "2",
+    "object_repr": "tecsup - 100.00%",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Min purchase\", \"Max discount\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 47,
+  "fields": {
+    "action_time": "2025-11-29T05:57:42.522Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "1",
+    "object_repr": "Order ORD-PPS5OPCR0P - yonaydixson - S/ 75.00",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Coupon\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 48,
+  "fields": {
+    "action_time": "2025-11-29T05:57:50.147Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "1",
+    "object_repr": "Order ORD-PPS5OPCR0P - yonaydixson - S/ 75.00",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Coupon\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 49,
+  "fields": {
+    "action_time": "2025-11-29T06:02:43.704Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "18",
+    "object_repr": "Hortensia Azul",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 50,
+  "fields": {
+    "action_time": "2025-11-29T06:02:52.910Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "18",
+    "object_repr": "Hortensia Azul",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 51,
+  "fields": {
+    "action_time": "2025-11-29T06:06:33.489Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "2",
+    "object_repr": "Order ORD-GQL4F48D27 - yonaydixson - S/ 40.00",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 52,
+  "fields": {
+    "action_time": "2025-11-29T06:06:53.797Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "2",
+    "object_repr": "Order ORD-GQL4F48D27 - yonaydixson - S/ 40.00",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 53,
+  "fields": {
+    "action_time": "2025-11-29T06:07:15.688Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "2",
+    "object_repr": "Order ORD-GQL4F48D27 - yonaydixson - S/ 40.00",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 54,
+  "fields": {
+    "action_time": "2025-11-29T06:07:27.487Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "2",
+    "object_repr": "Order ORD-GQL4F48D27 - yonaydixson - S/ 40.00",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 55,
+  "fields": {
+    "action_time": "2025-11-29T06:08:16.223Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "2",
+    "object_repr": "Order ORD-GQL4F48D27 - yonaydixson - S/ 40.00",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 56,
+  "fields": {
+    "action_time": "2025-11-29T06:09:46.617Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "peru - 10.00%",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 57,
+  "fields": {
+    "action_time": "2025-11-29T06:14:31.549Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "3",
+    "object_repr": "Order ORD-LV8T5RKPR8 - yonaydixson - S/ 135.00",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 58,
+  "fields": {
+    "action_time": "2025-11-29T08:55:11.630Z",
+    "user": 3,
+    "content_type": 8,
+    "object_id": "1",
+    "object_repr": "1",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 59,
+  "fields": {
+    "action_time": "2025-11-29T08:56:46.562Z",
+    "user": 3,
+    "content_type": 5,
+    "object_id": "3",
+    "object_repr": "yonaydixson",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 60,
+  "fields": {
+    "action_time": "2025-11-29T09:57:12.537Z",
+    "user": 3,
+    "content_type": 13,
+    "object_id": "1",
+    "object_repr": "peru - 10.00%",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Usage limit\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 61,
+  "fields": {
+    "action_time": "2025-11-29T18:01:05.766Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "4",
+    "object_repr": "Rosa Roja Clásica",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 62,
+  "fields": {
+    "action_time": "2025-11-29T18:01:19.137Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "4",
+    "object_repr": "Rosa Roja Clásica",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 63,
+  "fields": {
+    "action_time": "2025-11-29T18:04:41.371Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "5",
+    "object_repr": "Rosa Blanca Elegante",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 64,
+  "fields": {
+    "action_time": "2025-11-29T18:04:51.665Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "5",
+    "object_repr": "Rosa Blanca Elegante",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 65,
+  "fields": {
+    "action_time": "2025-11-29T18:05:25.177Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "7",
+    "object_repr": "Rosa Amarilla Brillante",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 66,
+  "fields": {
+    "action_time": "2025-11-29T18:05:39.441Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "7",
+    "object_repr": "Rosa Amarilla Brillante",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 67,
+  "fields": {
+    "action_time": "2025-11-29T18:05:59.850Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "6",
+    "object_repr": "Rosa Rosa Romántica",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 68,
+  "fields": {
+    "action_time": "2025-11-29T18:06:06.623Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "6",
+    "object_repr": "Rosa Rosa Romántica",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 69,
+  "fields": {
+    "action_time": "2025-11-29T18:07:15.000Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "8",
+    "object_repr": "Monstera Deliciosa",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 70,
+  "fields": {
+    "action_time": "2025-11-29T18:08:30.860Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "8",
+    "object_repr": "Monstera Deliciosa",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 71,
+  "fields": {
+    "action_time": "2025-11-29T18:09:44.259Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "9",
+    "object_repr": "Pothos Dorado",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 72,
+  "fields": {
+    "action_time": "2025-11-29T18:09:53.336Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "9",
+    "object_repr": "Pothos Dorado",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 73,
+  "fields": {
+    "action_time": "2025-11-29T18:10:21.128Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "10",
+    "object_repr": "Sansevieria Trifasciata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 74,
+  "fields": {
+    "action_time": "2025-11-29T18:10:29.727Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "10",
+    "object_repr": "Sansevieria Trifasciata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 75,
+  "fields": {
+    "action_time": "2025-11-29T18:17:18.627Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "11",
+    "object_repr": "Ficus Lyrata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 76,
+  "fields": {
+    "action_time": "2025-11-29T18:17:24.772Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "11",
+    "object_repr": "Ficus Lyrata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 77,
+  "fields": {
+    "action_time": "2025-11-29T18:18:37.311Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "13",
+    "object_repr": "Echeveria Elegans",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 78,
+  "fields": {
+    "action_time": "2025-11-29T18:18:44.394Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "14",
+    "object_repr": "Aloe Vera",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 79,
+  "fields": {
+    "action_time": "2025-11-29T18:19:00.778Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "13",
+    "object_repr": "Echeveria Elegans",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 80,
+  "fields": {
+    "action_time": "2025-11-29T18:19:24.001Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "12",
+    "object_repr": "Calathea Medallion",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 81,
+  "fields": {
+    "action_time": "2025-11-29T18:19:32.163Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "12",
+    "object_repr": "Calathea Medallion",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 82,
+  "fields": {
+    "action_time": "2025-11-29T18:19:38.667Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "15",
+    "object_repr": "Crassula Ovata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 83,
+  "fields": {
+    "action_time": "2025-11-29T18:20:12.190Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "16",
+    "object_repr": "Haworthia Fasciata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 84,
+  "fields": {
+    "action_time": "2025-11-29T18:20:20.603Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "17",
+    "object_repr": "Lavanda",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 85,
+  "fields": {
+    "action_time": "2025-11-29T18:21:15.640Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "14",
+    "object_repr": "Aloe Vera",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 86,
+  "fields": {
+    "action_time": "2025-11-29T18:21:25.721Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "15",
+    "object_repr": "Crassula Ovata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 87,
+  "fields": {
+    "action_time": "2025-11-29T18:22:40.514Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "16",
+    "object_repr": "Haworthia Fasciata",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 88,
+  "fields": {
+    "action_time": "2025-11-29T18:22:50.331Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "17",
+    "object_repr": "Lavanda",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 89,
+  "fields": {
+    "action_time": "2025-11-29T18:22:58.268Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "19",
+    "object_repr": "Geranio Rojo",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 90,
+  "fields": {
+    "action_time": "2025-11-29T18:23:07.968Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "20",
+    "object_repr": "Petunia Multicolor",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 91,
+  "fields": {
+    "action_time": "2025-11-29T18:24:10.190Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "19",
+    "object_repr": "Geranio Rojo",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 92,
+  "fields": {
+    "action_time": "2025-11-29T18:24:25.224Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "20",
+    "object_repr": "Petunia Multicolor",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 93,
+  "fields": {
+    "action_time": "2025-11-29T18:24:52.466Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "21",
+    "object_repr": "Arreglo de Rosas Rojas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 94,
+  "fields": {
+    "action_time": "2025-11-29T18:24:57.944Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "22",
+    "object_repr": "Ramo de Girasoles",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 95,
+  "fields": {
+    "action_time": "2025-11-29T18:25:01.442Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "23",
+    "object_repr": "Centro de Mesa Elegante",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 96,
+  "fields": {
+    "action_time": "2025-11-29T18:25:04.416Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "24",
+    "object_repr": "Cesta de Flores Mixtas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 97,
+  "fields": {
+    "action_time": "2025-11-29T18:25:07.166Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "25",
+    "object_repr": "Albahaca",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 98,
+  "fields": {
+    "action_time": "2025-11-29T18:25:12.281Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "26",
+    "object_repr": "Romero",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 99,
+  "fields": {
+    "action_time": "2025-11-29T18:25:15.526Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "27",
+    "object_repr": "Menta",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 100,
+  "fields": {
+    "action_time": "2025-11-29T18:25:19.124Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "28",
+    "object_repr": "Tomillo",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 101,
+  "fields": {
+    "action_time": "2025-11-29T18:25:23.125Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "29",
+    "object_repr": "Orquídea Phalaenopsis Blanca",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 102,
+  "fields": {
+    "action_time": "2025-11-29T18:25:25.908Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "30",
+    "object_repr": "Orquídea Morada",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 103,
+  "fields": {
+    "action_time": "2025-11-29T18:25:29.176Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "31",
+    "object_repr": "Orquídea Rosa",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 104,
+  "fields": {
+    "action_time": "2025-11-29T18:26:30.339Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "21",
+    "object_repr": "Arreglo de Rosas Rojas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 105,
+  "fields": {
+    "action_time": "2025-11-29T18:26:36.379Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "22",
+    "object_repr": "Ramo de Girasoles",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 106,
+  "fields": {
+    "action_time": "2025-11-29T18:27:36.267Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "23",
+    "object_repr": "Centro de Mesa Elegante",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 107,
+  "fields": {
+    "action_time": "2025-11-29T18:27:44.607Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "24",
+    "object_repr": "Cesta de Flores Mixtas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 108,
+  "fields": {
+    "action_time": "2025-11-29T18:27:53.564Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "24",
+    "object_repr": "Cesta de Flores Mixtas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 109,
+  "fields": {
+    "action_time": "2025-11-29T18:27:55.463Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "24",
+    "object_repr": "Cesta de Flores Mixtas",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 110,
+  "fields": {
+    "action_time": "2025-11-29T18:28:43.824Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "25",
+    "object_repr": "Albahaca",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 111,
+  "fields": {
+    "action_time": "2025-11-29T18:28:50.077Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "26",
+    "object_repr": "Romero",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 112,
+  "fields": {
+    "action_time": "2025-11-29T18:29:39.776Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "27",
+    "object_repr": "Menta",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 113,
+  "fields": {
+    "action_time": "2025-11-29T18:29:44.677Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "28",
+    "object_repr": "Tomillo",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 114,
+  "fields": {
+    "action_time": "2025-11-29T18:30:56.155Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "35",
+    "object_repr": "Planta Carnivora",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 115,
+  "fields": {
+    "action_time": "2025-11-29T18:32:08.493Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "30",
+    "object_repr": "Orquídea Morada",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 116,
+  "fields": {
+    "action_time": "2025-11-29T18:32:15.313Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "31",
+    "object_repr": "Orquídea Rosa",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 117,
+  "fields": {
+    "action_time": "2025-11-29T18:33:20.793Z",
+    "user": 3,
+    "content_type": 1,
+    "object_id": "29",
+    "object_repr": "Orquídea Phalaenopsis Blanca",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 118,
+  "fields": {
+    "action_time": "2025-11-29T18:40:29.458Z",
+    "user": 3,
+    "content_type": 8,
+    "object_id": "1",
+    "object_repr": "pepitho",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\", \"Permissions\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 119,
+  "fields": {
+    "action_time": "2025-11-29T18:40:52.353Z",
+    "user": 3,
+    "content_type": 8,
+    "object_id": "1",
+    "object_repr": "Solo auth y admin",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 120,
+  "fields": {
+    "action_time": "2025-11-29T18:42:01.612Z",
+    "user": 3,
+    "content_type": 5,
+    "object_id": "5",
+    "object_repr": "pepito",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"password\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 121,
+  "fields": {
+    "action_time": "2025-11-29T18:43:22.609Z",
+    "user": 3,
+    "content_type": 5,
+    "object_id": "5",
+    "object_repr": "pepito",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Staff status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 122,
+  "fields": {
+    "action_time": "2025-11-29T18:44:22.950Z",
+    "user": 3,
+    "content_type": 5,
+    "object_id": "5",
+    "object_repr": "pepito",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Groups\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 123,
+  "fields": {
+    "action_time": "2025-11-29T18:45:43.039Z",
+    "user": 3,
+    "content_type": 8,
+    "object_id": "1",
+    "object_repr": "Administracion de Pruductos",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Name\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 124,
+  "fields": {
+    "action_time": "2025-11-29T18:46:35.738Z",
+    "user": 3,
+    "content_type": 15,
+    "object_id": "5",
+    "object_repr": "yonaydixson - Cesta de Flores Mixtas - 5⭐",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 125,
+  "fields": {
+    "action_time": "2025-11-29T18:50:51.399Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "1",
+    "object_repr": "Order ORD-PPS5OPCR0P - yonaydixson - S/ 75.00",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Status\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 126,
+  "fields": {
+    "action_time": "2025-11-29T18:51:01.261Z",
+    "user": 3,
+    "content_type": 11,
+    "object_id": "1",
+    "object_repr": "Order ORD-PPS5OPCR0P - yonaydixson - S/ 75.00",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 1,
+  "fields": {
+    "name": "Administracion de Pruductos",
+    "permissions": [
+      17,
+      18,
+      19,
+      20,
+      53,
+      54,
+      55,
+      56,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      49,
+      50,
+      51,
+      52,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      1,
+      2,
+      3,
+      4,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64
+    ]
+  }
+}
+]
