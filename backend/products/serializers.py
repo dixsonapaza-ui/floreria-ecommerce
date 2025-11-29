@@ -48,6 +48,7 @@ class ProductSerializer(serializers.ModelSerializer):
     
     def get_image(self, obj):
         """Retorna la URL de la imagen (archivo subido o URL externa)"""
+        import os
         request = self.context.get('request')
         image_url = obj.get_image_url()
         
@@ -56,8 +57,14 @@ class ProductSerializer(serializers.ModelSerializer):
             if request:
                 return request.build_absolute_uri(image_url)
             else:
-                # Si no hay request, usar la URL base del backend
-                return f"http://127.0.0.1:8000{image_url}"
+                # Si no hay request, usar la URL base del backend desde variables de entorno
+                backend_url = os.getenv('BACKEND_URL', 'https://floreria-backend-npad.onrender.com')
+                # Asegurar que sea HTTPS
+                if backend_url.startswith('http://'):
+                    backend_url = backend_url.replace('http://', 'https://')
+                elif not backend_url.startswith('http'):
+                    backend_url = f'https://{backend_url}'
+                return f"{backend_url}{image_url}"
         
         return image_url
 
